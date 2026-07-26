@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env/
+
+# Checkpoint / 模型权重
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 大文件（可选）
+*.zip
+*.tar.gz
+*.rar
