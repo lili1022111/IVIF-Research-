@@ -24,6 +24,10 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 
+# Office 文档
+*.doc
+*.docx
+
 # 大文件（可选）
 *.zip
 *.tar.gz
